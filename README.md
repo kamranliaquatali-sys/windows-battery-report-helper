@@ -80,6 +80,33 @@ Once you have a battery report, these free browser tools answer the next questio
 
 All tools are listed on the [Battery Health Lab tools page](https://batteryhealthlab.com/tools/). To compare your numbers with real laptops, see the [real laptop battery report data](https://batteryhealthlab.com/data/real-laptop-battery-reports.html) from four Windows laptops (CSV, CC BY 4.0).
 
+## All battery guides
+
+Step-by-step guides for reading and acting on the battery report. Each one uses real reports from Windows laptops.
+
+**Check battery health**
+- [How to check battery health in Windows 11](https://batteryhealthlab.com/guides/check-battery-health-windows-11.html)
+- [How to read a Windows battery report](https://batteryhealthlab.com/guides/understand-windows-battery-report.html)
+- [Battery health percentage: formula and what it means](https://batteryhealthlab.com/guides/battery-health-percentage.html)
+- [How accurate is the battery health number?](https://batteryhealthlab.com/guides/battery-health-accuracy.html)
+- [Battery cycle count in Windows 11](https://batteryhealthlab.com/guides/check-laptop-battery-cycle-count-windows-11.html)
+- [Battery life estimates in the battery report](https://batteryhealthlab.com/guides/windows-battery-report-battery-life-estimates.html)
+- [Suspended vs Connected standby in the battery report](https://batteryhealthlab.com/guides/windows-battery-report-suspended-connected-standby.html)
+
+**Battery drain and charging**
+- [Why is my laptop battery draining so fast? (Windows 11)](https://batteryhealthlab.com/guides/laptop-battery-draining-fast-windows-11.html)
+- [Laptop battery draining while plugged in](https://batteryhealthlab.com/guides/laptop-battery-draining-while-plugged-in.html)
+- [Laptop stops charging at 80 percent](https://batteryhealthlab.com/guides/laptop-stops-charging-at-80-percent.html)
+- [How to charge a laptop battery correctly](https://batteryhealthlab.com/guides/how-to-charge-laptop-battery.html)
+
+**Lifespan and replacement**
+- [How long do laptop batteries last?](https://batteryhealthlab.com/guides/how-long-do-laptop-batteries-last.html)
+- [When to replace a laptop battery](https://batteryhealthlab.com/guides/when-to-replace-laptop-battery.html)
+- [3-cell vs 4-cell vs 6-cell laptop batteries](https://batteryhealthlab.com/guides/laptop-battery-cells-hours.html)
+- [Check a used laptop's battery before buying](https://batteryhealthlab.com/guides/check-used-laptop-battery-before-buying.html)
+
+See every guide on one page: [Battery guides hub](https://batteryhealthlab.com/guides/). For how the online checker reads the report (parsing, formulas, privacy), see [How the checker works](https://batteryhealthlab.com/how-the-checker-works.html).
+
 ## Privacy
 
 These scripts only call the built-in Windows `powercfg` utility and write HTML files to locations you choose. Review scripts before running them, especially when downloaded from the internet.
