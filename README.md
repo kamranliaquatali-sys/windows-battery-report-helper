@@ -42,6 +42,14 @@ If PowerShell blocks the script, you can use Windows' command directly instead:
 powercfg /batteryreport /output "$env:USERPROFILE\Desktop\battery-report.html"
 ```
 
+### No-download shortcut (Win + R)
+
+No script needed. Press **Win + R**, paste this line and press **Enter**. It saves the report to your Desktop (including OneDrive-synced Desktops) and opens the [free battery health checker](https://batteryhealthlab.com/#checker), where you drop the file in:
+
+```text
+powershell -NoProfile -Command "powercfg /batteryreport /output ([Environment]::GetFolderPath('Desktop')+'\battery-report.html'); start 'https://batteryhealthlab.com/#checker'"
+```
+
 ### If the command fails
 
 If `powercfg` returns an error such as `0x422`, "not recognized as the name of a cmdlet" or "Invalid Parameters", see [Windows battery report error messages and fixes](https://batteryhealthlab.com/guides/windows-11-battery-report-not-working.html#error-messages). On Windows 10, the [Windows 10 battery report guide](https://batteryhealthlab.com/guides/battery-report-windows-10.html) covers the Win + X route and the Command Prompt vs PowerShell syntax.
